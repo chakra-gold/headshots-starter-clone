@@ -8,6 +8,10 @@ This project was built to give developers & makers a great starting point into b
 
 [![Headshot AI Demo](/public/demo.png)](https://headshots-starter.vercel.app/)
 
+## Recap (2025)
+
+This repository is a copy of the open-source Headshot AI starter by Astria (MIT, see [`LICENSE.md`](LICENSE.md)), imported in a single commit on 2025-01-19. There have been no commits since then, so everything below is the upstream documentation as it was at import time. History: [`CHANGELOG.md`](CHANGELOG.md).
+
 ## Incoming changes
 
 Incoming [PR]((https://github.com/astriaai/headshots-starter/pull/121)) has been merged to allow usage of  Astria's packs API which helps you avoid hardcoding prompts in your code as well as offering different packs of prompts, and switching to the new Flux model fine-tuning easily.
